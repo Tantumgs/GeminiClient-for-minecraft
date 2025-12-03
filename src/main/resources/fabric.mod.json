@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "geminiclient",
+  "version": "${version}",
+  "name": "Gemini Client",
+  "description": "A Minecraft cheat client.",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/geminiclient/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.geminiclient.Main"
+    ],
+    "client": [
+      "com.example.geminiclient.GeminiClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric": "*",
+    "minecraft": "1.19.4"
+  }
+}
