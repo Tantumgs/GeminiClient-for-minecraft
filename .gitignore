@@ -1,29 +1,20 @@
-### IntelliJ IDEA ###
+# Gradle
+.gradle/
+build/
+run/
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
+# IntelliJ IDEA
+.idea/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# Compiled Java
+*.class
+*.jar
+*.hprof
 
-### VS Code ###
-.vscode/
+# Logs
+logs/
 
-### Mac OS ###
+# Other
 .DS_Store
+Thumbs.db

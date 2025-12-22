@@ -9,15 +9,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(MinecraftClient.class)
 public class MinecraftClientMixin {
 
-    // Принудительно разрешаем сетевую игру
+    // Принудительно разрешаем сетевую игру. Этого достаточно.
     @Inject(method = "isMultiplayerEnabled", at = @At("HEAD"), cancellable = true)
     private void forceEnableMultiplayer(CallbackInfoReturnable<Boolean> info) {
-        info.setReturnValue(true);
-    }
-    
-    // Блокируем проверку "социальных взаимодействий", которая тоже может мешать
-    @Inject(method = "isSocialInteractionsEnabled", at = @At("HEAD"), cancellable = true)
-    private void forceEnableSocialInteractions(CallbackInfoReturnable<Boolean> info) {
         info.setReturnValue(true);
     }
 }
